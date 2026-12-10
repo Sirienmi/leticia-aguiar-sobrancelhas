@@ -49,7 +49,7 @@ p{color:var(--body)}
 .logo-s{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 
 /* HERO */
-.hero{position:relative;min-height:1000px;overflow:hidden;background:radial-gradient(60% 70% at 75% 40%,#FFF8EE 0%,rgba(237,222,204,0) 70%),var(--bg)}
+.hero{position:relative;min-height:clamp(760px,60vw,1000px);overflow:hidden;background:radial-gradient(60% 70% at 75% 40%,#FFF8EE 0%,rgba(237,222,204,0) 70%),var(--bg)}
 .hero .wrap{position:relative;z-index:3;padding-top:40px}
 .hero-copy{max-width:720px;margin-top:100px;display:flex;flex-direction:column;gap:32px}
 .badge{align-self:flex-start;display:inline-flex;gap:10px;align-items:center;padding:10px 20px;border-radius:999px;background:rgba(255,255,255,.45);border:1px solid rgba(185,151,90,.6);font-size:15px;font-weight:600}
@@ -60,10 +60,10 @@ p{color:var(--body)}
 .cta-note{font-size:15px;font-weight:500;color:#8A7560;line-height:1.4}
 .hero-photos{position:absolute;top:0;bottom:0;right:0;left:max(50vw,calc(max(0px,(100vw - 1440px)/2) + var(--pad) + min(5vw,84px)*7.9 + 24px));z-index:2;pointer-events:none}
 .ph-main,.ph-back{position:absolute;will-change:transform}
-.ph-main{width:min(960px,82%);right:-2%;top:40px;z-index:2;
+.ph-main{width:min(960px,90%);right:-4%;top:40px;z-index:2;
   -webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 96%),linear-gradient(90deg,transparent 0,#000 16%);-webkit-mask-composite:source-in;
   mask-image:linear-gradient(180deg,#000 70%,transparent 96%),linear-gradient(90deg,transparent 0,#000 16%);mask-composite:intersect}
-.ph-back{width:min(520px,46%);left:0;top:150px;opacity:.55;z-index:1;
+.ph-back{width:min(520px,50%);left:-6%;top:16%;opacity:.55;z-index:1;
   -webkit-mask-image:radial-gradient(ellipse 50% 55% at 50% 42%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 50% 55% at 50% 42%,#000 60%,transparent 100%)}
 .ribbons{position:absolute;left:-5%;right:-5%;bottom:30px;height:170px;z-index:4;pointer-events:none}
 .ribbon{position:absolute;left:0;width:110%;overflow:hidden;white-space:nowrap;padding:16px 0}
@@ -153,7 +153,6 @@ footer small{font-size:14px;color:var(--muted)}
 .zoom-in.in{opacity:1;transform:scale(1)}
 
 /* Responsive */
-@media (max-width:1279px) and (min-width:821px){ .ph-back{display:none} }
 @media (max-width:1100px){
   .services .wrap{grid-template-columns:1fr;gap:56px}
   .svc-media{margin:0 auto}
